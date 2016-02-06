@@ -1,1 +1,1 @@
-Welcome to the VuFind-2.x wiki!
+[Admin documentation](https://github.com/moravianlibrary/VuFind-2.x/wiki/Admin-Documentation)
