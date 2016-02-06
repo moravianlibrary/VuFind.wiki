@@ -2,8 +2,8 @@
 Admin is accessible at domain.tld/Admin controller.
 
 ## Content
-* [Portal pages](https://github.com/moravianlibrary/VuFind-2.x/wiki/_new#portal-pages)
-* [Permissions Manager](https://github.com/moravianlibrary/VuFind-2.x/wiki/_new#permissions-manager)
+* [Portal pages](https://github.com/moravianlibrary/VuFind-2.x/wiki/Admin-Documentation#portal-pages)
+* [Permissions Manager](https://github.com/moravianlibrary/VuFind-2.x/wiki/Admin-Documentation#permissions-manager)
 
 ## Portal pages
 Portal pages is simple CMS(Content management system) for VuFind 2.x. It uses DB table _portal_pages_ in MySQL _vufind_ database.
